@@ -1,0 +1,49 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Musrenbang - Kelurahan Manisrejo (User)</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Musrenbang Kelurahan Manisrejo</h1>
+<nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="login.html">Login Admin</a> <!-- 🔑 tombol login -->
+  </nav>
+    <section class="card">
+      <h2>Informasi Layanan Kelurahan</h2>
+      <p>Selamat datang di layanan musrenbang online Kelurahan Manisrejo. Silakan tambah usulan dan lihat statusnya di daftar bawah.</p>
+    </section>
+
+    <section class="card">
+      <h2>Tambah Usulan</h2>
+      <form id="proposalForm">
+        <div class="row">
+          <input type="text" name="rt" placeholder="No. RT" required>
+          <input type="text" name="rw" placeholder="No. RW" required>
+        </div>
+        <input type="text" name="namaKerjaan" placeholder="Nama Kerjaan" required>
+        <input type="number" name="anggaran" placeholder="Anggaran (IDR)" required>
+        <button type="submit">Tambah Usulan</button>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Daftar Usulan</h2>
+      <table id="proposalsTable">
+        <thead>
+          <tr>
+            <th>No</th><th>RT</th><th>RW</th><th>Nama Kerjaan</th><th>Anggaran</th><th>Status</th><th>Aksi</th>
+          </tr>
+        </thead>
+        <tbody></tbody>
+      </table>
+    </section>
+  </div>
+
+  <script src="/js/app.js"></script>
+</body>
+</html>
